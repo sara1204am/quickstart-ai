@@ -1,0 +1,17 @@
+{
+  "Common": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  },
+  "Auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "welcome": "Welcome back"
+  },
+  "Dashboard": {
+    "title": "AI Orchestra Platform",
+    "overview": "Overview"
+  }
+}

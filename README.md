@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Tutator ZN45 Smart Platform
 
-## Getting Started
+Bienvenido al núcleo de la plataforma inteligente Tutator ZN45. Este repositorio es un ecosistema de **Next.js 15** diseñado para la generación dinámica de módulos empresariales mediante orquestación agéntica.
 
-First, run the development server:
+## 🏛️ Arquitectura del Sistema
 
+La plataforma se basa en una arquitectura de **Orquestación Cognitiva**:
+
+-   **`agents/`**: Contiene la inteligencia de la plataforma. El `CentralOrchestrator` enruta las peticiones de creación de módulos, cirugía de componentes y gestión documental.
+-   **`flows/`**: Define las recetas de generación de código (DMS, CRUD, Tables).
+-   **`core-library/`**: Nuestra librería de diseño y servicios base (UI, API, Auth).
+-   **`generated/`**: Módulos vivos generados por la IA que pueden ser refinados en tiempo real.
+
+## 📂 Módulos Clave
+
+### 📂 Gestión Documental (DMS)
+Hemos implementado un motor DMS polimórfico que soporta:
+-   Carga asíncrona en 2 pasos (Físico -> Lógico).
+-   Edición de metadatos y reemplazo de archivos.
+-   Layout estándar "Table + Modal" para máxima usabilidad.
+-   *Ver más en: [DMS_ORCHESTRATOR.md](docs/orchestrator/DMS_ORCHESTRATOR.md)*
+
+### 📊 Smart Tables & Forms
+Motor de generación de CRUDs basado en contratos JSON de Tutator Gen. Soporta filtrado avanzado, ordenamiento y renderizado dinámico.
+
+## 🛠️ Guía de Desarrollo
+
+### Requisitos
+-   Node.js 20+
+-   Backend operativo en `localhost:3500` (configurado en `.env.local`).
+
+### Comandos
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install     # Instalar dependencias
+npm run dev     # Iniciar servidor de desarrollo
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🧠 Trabajo con IA
+Este repositorio está optimizado para ser operado por agentes de IA. Las reglas de diseño, protocolos de API y flujos de trabajo están documentados en los archivos `CLAUDE.md` y la carpeta `docs/`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+© 2026 Fondation Tutator. Confidential & Proprietary.

@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "target": "ES2017",
+    "target": "ESNext",
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
@@ -11,7 +11,7 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "react-jsx",
+    "jsx": "preserve",
     "incremental": true,
     "plugins": [
       {
@@ -19,16 +19,28 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@/core": ["./core-library/index"],
+      "@/core/ui": ["./core-library/ui/index"],
+      "@/core/forms": ["./core-library/forms/index"],
+      "@/core/viewer": ["./core-library/viewer/index"],
+      "@/core/table": ["./core-library/table/index"],
+      "@/core/dms": ["./core-library/dms/index"],
+      "@/core/theme": ["./core-library/theme/index"],
+      "@/core/config": ["./core-library/config/index"],
+      "@/core/validation": ["./core-library/validation/index"],
+      "@/core/hooks": ["./core-library/hooks/index"],
+      "@/core/*": ["./core-library/*"],
+      "@/agents/*": ["./agents/*"],
+      "@/flows/*": ["./flows/*"],
+      "@/features/*": ["./features/*"],
+      "@/generated/*": ["./generated/*"],
+      "@/context/*": ["./context-engineering/*"],
+      "@/events/*": ["./events/*"],
+      "@/plugins/*": ["./plugins/*"],
+      "@/engines/*": ["./engines/*"]
     }
   },
-  "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts",
-    "**/*.mts"
-  ],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
 }

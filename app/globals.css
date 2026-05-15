@@ -1,26 +1,72 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Fondos y Texto Neutros */
+  --background: 220 43% 99%; /* #FAFBFD - Almost White */
+  --foreground: 212 31% 17%; /* #1A2B3E - Text Primary */
+  
+  /* Colores Principales */
+  --primary: 206 52% 15%; /* #1A3A52 - Deep Navy */
+  --primary-foreground: 210 40% 98%;
+  
+  --secondary: 206 31% 33%; /* #2B5A7D - Slate Blue */
+  --secondary-foreground: 210 40% 98%;
+  
+  /* Acentos y Paleta Extendida */
+  --accent: 251 60% 62%; /* #7B68D6 - Purple Accent */
+  --accent-foreground: 210 40% 98%;
+  
+  --muted: 213 14% 64%; /* #8FA3B8 - Text Muted */
+  --muted-foreground: 214 21% 41%; /* #5B7795 - Text Secondary */
+  
+  /* Estados de Interfaz */
+  --success: 145 63% 42%; /* #27AE60 - Success Green */
+  --success-background: 145 63% 94%; /* #E8F8F0 - Success BG */
+  
+  --destructive: 354 70% 54%; /* #DC3545 - Danger Red */
+  --destructive-background: 354 70% 95%; /* #FCE8E8 - Danger BG */
+
+  /* Bordes e Inputs */
+  --border: 210 50% 90%; /* #D8E5F2 - Border Light */
+  --input: 210 50% 90%;
+  --ring: 206 52% 15%;
+  
+  --radius: 0.75rem; /* Un poco más redondeado para el look premium */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  /* En el modo oscuro, invertimos las profundidades pero mantenemos la esencia de la paleta */
+  --background: 212 31% 8%;
+  --foreground: 210 40% 98%;
+  
+  --primary: 206 52% 25%;
+  --primary-foreground: 210 40% 98%;
+  
+  --secondary: 206 31% 20%;
+  --secondary-foreground: 213 31% 91%;
+  
+  --muted: 217 19% 27%;
+  --muted-foreground: 215 20% 65%;
+  
+  --accent: 251 60% 70%;
+  --accent-foreground: 212 31% 10%;
+  
+  --border: 216 34% 17%;
+  --input: 216 34% 17%;
+  --ring: 217 91% 60%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
+
+/* Clases de utilidad para la paleta extendida */
+.bg-light-blue { background-color: #D8E5F2; }
+.bg-soft-periwinkle { background-color: #8B9FD6; }
+.bg-purple-highlight { background-color: #F0ECFF; }
+.text-periwinkle { color: #5B7DBE; }
